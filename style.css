@@ -740,8 +740,14 @@ body {
   }
 
   .section-header {
+    flex-direction: column;
+    align-items: flex-start;
     margin-bottom: 12px;
     padding-bottom: 8px;
+  }
+
+  .filter-tabs {
+    max-width: 260px;
   }
 
   .form-grid {

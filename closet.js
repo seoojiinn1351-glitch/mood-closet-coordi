@@ -44,15 +44,15 @@ function renderCloset() {
       ? closet
       : currentFilter === "찜"
       ? closet.filter((item) => Boolean(item.favorite))
-      : currentFilter === "구매함"
+      : currentFilter === "구매"
       ? closet.filter((item) => Boolean(item.purchased))
       : closet.filter((item) => item.category === currentFilter);
 
   if (filtered.length === 0) {
     if (currentFilter === "찜") {
       closetGrid.innerHTML = `<p class="empty-msg">아직 찜한 옷이 없습니다. 사진 오른쪽 위 ♡ 아이콘을 눌러 표시해 보세요!</p>`;
-    } else if (currentFilter === "구매함") {
-      closetGrid.innerHTML = `<p class="empty-msg">아직 구매함으로 표시된 옷이 없습니다.</p>`;
+    } else if (currentFilter === "구매") {
+      closetGrid.innerHTML = `<p class="empty-msg">아직 구매로 표시된 옷이 없습니다.</p>`;
     } else {
       closetGrid.innerHTML = `<p class="empty-msg">등록된 옷이 없습니다. <a href="index.html" class="inline-link">코디 만들기</a>에서 옷을 추가해 보세요!</p>`;
     }
@@ -87,7 +87,7 @@ function renderCloset() {
             <div class="badges">
               <span class="badge">${item.category}</span>
               <span class="badge mood">${moodLabel}</span>
-              ${isPurchased ? `<span class="badge purchased-badge">구매함</span>` : ""}
+              ${isPurchased ? `<span class="badge purchased-badge">구매</span>` : ""}
             </div>
             <div class="cloth-name">${item.name}</div>
             <div class="cloth-price">${Number(item.price).toLocaleString()}원</div>
@@ -98,7 +98,7 @@ function renderCloset() {
               ${isSelected ? "코디 보드에서 빼기" : "코디 보드에 올리기"}
             </button>
             <button type="button" class="purchase-btn ${isPurchased ? "done" : ""}" data-action="purchase" data-id="${item.id}">
-              ${isPurchased ? "구매 완료 ✓" : "구매함"}
+              ${isPurchased ? "구매 완료 ✓" : "구매"}
             </button>
             <div class="sub-actions">
               ${linkHtml}
