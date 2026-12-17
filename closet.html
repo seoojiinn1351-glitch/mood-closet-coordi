@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>내 옷장 - 무드 코디 & 예산 시뮬레이터</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1>내 옷장</h1>
+      <p>등록한 옷들을 확인하고 코디 보드에 올릴 아이템을 골라보세요.</p>
+      <nav class="page-nav">
+        <a href="index.html" class="nav-link">코디 만들기</a>
+        <a href="closet.html" class="nav-link active">내 옷장 (<span id="navClosetCount">0</span>)</a>
+        <a href="saved-coordi.html" class="nav-link">저장된 코디 (<span id="navSavedCount">0</span>)</a>
+      </nav>
+    </header>
+
+    <section class="card">
+      <div class="section-header">
+        <h2>보관 중인 옷 (<span id="closetCount">0</span>)</h2>
+        <div class="filter-tabs" id="filterTabs">
+          <button type="button" class="filter-btn active" data-category="전체">전체</button>
+          <button type="button" class="filter-btn" data-category="상의">상의</button>
+          <button type="button" class="filter-btn" data-category="하의">하의</button>
+          <button type="button" class="filter-btn" data-category="아우터">아우터</button>
+          <button type="button" class="filter-btn" data-category="신발">신발</button>
+        </div>
+      </div>
+
+      <div id="closetGrid" class="closet-grid"></div>
+    </section>
+  </div>
+
+  <script src="closet.js"></script>
+</body>
+</html>

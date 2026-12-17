@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>저장된 코디 - 무드 코디 & 예산 시뮬레이터</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1>저장된 코디</h1>
+      <p>코디 시뮬레이터에서 담아 둔 나만의 조합과 예산 내역을 확인하세요.</p>
+      <nav class="page-nav">
+        <a href="index.html" class="nav-link">코디 만들기</a>
+        <a href="closet.html" class="nav-link">내 옷장 (<span id="navClosetCount">0</span>)</a>
+        <a href="saved-coordi.html" class="nav-link active">저장된 코디 (<span id="navSavedCount">0</span>)</a>
+      </nav>
+    </header>
+
+    <section class="card">
+      <div class="section-header">
+        <h2>담아 둔 코디 목록 (<span id="savedCount">0</span>)</h2>
+        <button type="button" id="clearAllSavedBtn" class="chip-btn">전체 삭제</button>
+      </div>
+
+      <div id="savedList" class="saved-list"></div>
+    </section>
+  </div>
+
+  <script src="saved-coordi.js"></script>
+</body>
+</html>
